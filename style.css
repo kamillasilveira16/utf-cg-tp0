@@ -45,3 +45,53 @@ body {
     font-size: 20px;
     padding: 12px 24px;
 }
+
+#botao-coracao {
+    position: relative;
+    width: 100px;
+    height: 90px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transform: rotate(-45deg);
+    margin: 30px auto;
+    display: block;
+}
+
+#botao-coracao::before,
+#botao-coracao::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 90px;
+    background-color: red;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+#botao-coracao::before {
+    top: -45px;
+    left: 0;
+}
+
+#botao-coracao::after {
+    top: 0;
+    left: 45px;
+}
+
+#botao-coracao span {
+    position: relative;
+    z-index: 1;
+    display: block;
+    transform: rotate(45deg);
+    top: -5px;
+}
+
+#botao-coracao:hover,
+#botao-coracao:hover::before,
+#botao-coracao:hover::after {
+    background-color: #ff3333;
+}

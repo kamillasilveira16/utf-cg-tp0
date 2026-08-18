@@ -35,24 +35,42 @@
         A cachorrinha da foto é a Mel. Ela foi minha companheira por muitos anos e teve um lugar muito especial na minha vida. Infelizmente, ela faleceu em 2023, mas guardo com muito carinho todas as lembranças que vivi ao lado dela. Escolhi colocar sua foto nesta página como uma forma de homenageá-la e de representar alguém que fez parte de momentos muito importantes da minha vida.
     </p>
     
+    <p>
+    Também quero apresentar uma pessoa muito especial para mim: meu namorado, João Pedro. Estamos juntos há 3 anos e compartilhamos muitos momentos, dentro e fora da faculdade. Além de também cursar Engenharia de Computação, ele gosta muito de jogos, música e filmes. Como ele também está desenvolvendo sua própria página para este trabalho, deixei abaixo um botão para quem quiser conhecer um pouco mais sobre ele.
+    </p>
+    
+    <button id="botao-coracao">
+        <span>Meu namorado João</span>
+    </button>
+
     <button id="botao-foguete">
         🚀 Lançar foguetes
     </button>
 
     <script>
-        const botao = document.getElementById("botao-foguete");
-        botao.addEventListener("click", function () {
+        const botaoFoguete = document.getElementById("botao-foguete");
+
+        botaoFoguete.addEventListener("click", function () {
             for (let i = 0; i < 10; i++) {
                 const foguete = document.createElement("div");
                 foguete.textContent = "🚀";
                 foguete.classList.add("foguete");
+
                 const posicaoX = Math.random() * 90;
                 foguete.style.left = posicaoX + "vw";
+
                 document.body.appendChild(foguete);
+
                 foguete.addEventListener("animationend", function () {
-                foguete.remove();
+                    foguete.remove();
                 });
             }
+        });
+
+        const botaoCoracao = document.getElementById("botao-coracao");
+
+        botaoCoracao.addEventListener("click", function () {
+            window.open("https://joaopedroguimaraes004.github.io/utf-cg-tp0/", "_blank");
         });
     </script>
 

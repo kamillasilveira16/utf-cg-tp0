@@ -1,0 +1,25 @@
+body {
+    background-color: rgb(228, 201, 217);
+    font-family: Verdana, sans-serif;
+
+    h1 {
+        font-family: "Dancing Script", cursive;
+        font-size: 60px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    p {
+        font-size: 18px;
+        line-height:1.5;
+    }
+}
+
+.foto-mel {
+    width: 300px;
+    border-radius: 10%;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+

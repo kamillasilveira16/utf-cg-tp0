@@ -23,3 +23,25 @@ body {
     margin-bottom: 10px;
 }
 
+.foguete {
+    position: fixed;
+    bottom: 0;
+    font-size: 40px;
+    animation: subir 3s linear forwards;
+}
+@keyframes subir {
+    from {
+        bottom: 0;
+    }
+
+    to {
+        bottom: 100vh;
+    }
+}
+
+#botao-foguete {
+    display: block;
+    margin: 20px auto;
+    font-size: 20px;
+    padding: 12px 24px;
+}
